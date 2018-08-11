@@ -1,6 +1,3 @@
-## Demonstrations
-As of now, I have implemented two player algorithms with varying degrees of success.
-
 ### Constrained Velocity Obstacle Algorithm
 The constrained velocity obstacle algorithm uses a linear velocity obstacle predictor based approach with an infinite horizon but constrained bounds, and picks the best possible move at the current instant in a greedy fashion.  
 Note that when these demonstrations were recorded, the bot was incapable of dodging lasers. Watch as it struggles to deathbomb through every laser it sees.  
