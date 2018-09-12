@@ -3,7 +3,7 @@ It is necessary to understand the general structure of twinject (Architecture) i
 
 Supporting a previously unsupported game with twinject is a multi-step process:
 
-1. Determine compatibility of general hooks/code
+### 1. Determine compatibility of general hooks/code
 
 Although the general purpose code should theoretically be compatible with all games, there are some minor inconsistencies in the game engine which may cause the assumptions made to break down.
 
@@ -28,7 +28,7 @@ Last resort method, should only be used for radically different game engines (th
 
 `TODO`
 
-2. Implement game-specific hooks/code
+### 2. Implement game-specific hooks/code
 
 Most of the code regarding bullet/enemy/laser position, detection etc. is game-specific, since the game-engines change almost every game which makes them incompatible (besides games like th10/th11). Although the same hooking/polling structure can be used throughout all the games, the actual method for obtaining game information must be redesigned. This process is usually very involved, requiring reverse-engineering of the game.
 
