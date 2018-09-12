@@ -33,3 +33,15 @@ Last resort method, should only be used for radically different game engines (th
 Most of the code regarding bullet/enemy/laser position, detection etc. is game-specific, since the game-engines change almost every game which makes them incompatible (besides games like th10/th11). Although the same hooking/polling structure can be used throughout all the games, the actual method for obtaining game information must be redesigned. This process is usually very involved, requiring reverse-engineering of the game.
 
 `TODO`
+
+## Supporting a Non-Touhou Game
+If you want to use twinject with another game that isn't from the Touhou Project, then almost all of the code I have written will be of no use to you since even the shared code is specific to Direct3D 9.0 + DirectInput 8.
+
+If the game you want to support also uses these libraries, then twinject will work perfectly with them with the guidelines above. Otherwise, although the shared code is not useful, twinject still provides a useful framework with the following components:
+- DLL injection of hook DLL
+- Hooking framework
+- Patch framework
+- Drawing framework
+- Key proxying and processing framework
+
+The components above an be reused no matter what the target game's game engine is.
